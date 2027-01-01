@@ -43,7 +43,7 @@
 |---|---|
 | `OC2SakuraRelay-Setup-v0.6.0.exe` | 主机或自己安装 MOD（含随包 BepInEx 5.4.23.5 x86） |
 | `OC2SakuraRelay-Uninstaller-v0.6.0.exe` | 安全卸载本 MOD，尽量恢复原生游戏文件 |
-| `OC2SakuraRelay-好友一键包-v0.6.0.zip` | 发给朋友：解压后先看说明，内有 `1-安装MOD.exe`、`2-删除MOD.exe` |
+| `OC2SakuraRelay-FriendPack-v0.6.0.zip`（好友一键包） | 发给朋友：解压后先看说明，内有 `1-安装MOD.exe`、`2-删除MOD.exe` |
 | `OC2SakuraRelay-v0.6.0.zip` | 完整的命令行脚本安装包，供排错或高级安装使用 |
 
 ### 主机
