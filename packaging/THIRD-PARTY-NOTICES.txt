@@ -1,0 +1,7 @@
+本安装包包含 BepInEx 5.4.23.5（win x86）及其官方发行包内的组件。
+BepInEx 项目：https://github.com/BepInEx/BepInEx
+BepInEx 以 GNU Lesser General Public License 2.1 or later 发布；
+许可证全文见同目录的 BepInEx-LICENSE.txt。
+BepInEx 官方包内的其他组件（例如 HarmonyX、Doorstop、Mono.Cecil 等）按其各自许可证分发，详见 BepInEx 上游仓库。本安装包未修改这些第三方二进制文件。
+
+OC2 Sakura Relay 是本安装包附带的独立 MOD，不隶属于 Team17、Overcooked! 2 或 SakuraFrp/樱花联机。

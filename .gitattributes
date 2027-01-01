@@ -1,0 +1,11 @@
+# The .cmd shims intentionally run on Chinese Windows CMD (code page 936).
+# Store them as UTF-8 in Git so they are readable on GitHub, and check them
+# out in GBK for Windows CMD.
+*.cmd -text working-tree-encoding=GBK
+
+# Preserve executable/text line endings for Windows scripts.
+*.ps1 text eol=crlf
+*.cs text eol=crlf
+*.csproj text eol=crlf
+
+*.png binary

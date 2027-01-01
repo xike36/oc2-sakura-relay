@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <AssemblyName>AutoRouteTests</AssemblyName>
+    <RootNamespace>AutoRouteTests</RootNamespace>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="AutoRouteTests.cs" />
+    <Compile Include="..\src\RelayCore.cs" Link="RelayCore.cs" />
+    <Compile Include="..\src\PathQuality.cs" Link="PathQuality.cs" />
+    <Compile Include="..\src\ConsoleCommands.cs" Link="ConsoleCommands.cs" />
+  </ItemGroup>
+</Project>

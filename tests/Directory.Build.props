@@ -1,0 +1,8 @@
+<Project>
+  <!-- All test projects share this directory. Keep their restore/build state separate
+       so running one test project can never reuse another project's executable. -->
+  <PropertyGroup>
+    <BaseIntermediateOutputPath>$(MSBuildThisFileDirectory)obj\$(MSBuildProjectName)\</BaseIntermediateOutputPath>
+    <BaseOutputPath>$(MSBuildThisFileDirectory)bin\$(MSBuildProjectName)\</BaseOutputPath>
+  </PropertyGroup>
+</Project>
