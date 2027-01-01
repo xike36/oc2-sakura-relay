@@ -15,7 +15,7 @@
 
 - `OC2SakuraRelay-Setup-v0.6.0.exe` — 主安装器
 - `OC2SakuraRelay-Uninstaller-v0.6.0.exe` — 卸载器
-- `OC2SakuraRelay-好友一键包-v0.6.0.zip` — 发给朋友
+- `OC2SakuraRelay-FriendPack-v0.6.0.zip` — 好友一键包，发给朋友（GitHub Release 附件使用 ASCII 文件名）
 - `OC2SakuraRelay-v0.6.0.zip` — 脚本安装/排错用的完整包
 - `SHA256SUMS-v0.6.0.txt` — 校验值
 
@@ -26,7 +26,7 @@
 ```text
 e12b584ea9cc891ef7554ffdc2386d5665dde3592ec687e82172b3bae4296d45  OC2SakuraRelay-Setup-v0.6.0.exe
 8e7a8e699237a12a1b7afcb791a591696f81ae059aa0ad2f223868a84eb5172a  OC2SakuraRelay-Uninstaller-v0.6.0.exe
-c1679ce49a4438476a8dba28c2291a7718614877dc67cb5b92246d46b7c293bc  OC2SakuraRelay-好友一键包-v0.6.0.zip
+c1679ce49a4438476a8dba28c2291a7718614877dc67cb5b92246d46b7c293bc  OC2SakuraRelay-FriendPack-v0.6.0.zip
 f3e7e12a818bf1469f29eb35396e3ea8926b3c37866473e01f05cd061d0acfaf  OC2SakuraRelay-v0.6.0.zip
 ```
 
@@ -40,4 +40,3 @@ f3e7e12a818bf1469f29eb35396e3ea8926b3c37866473e01f05cd061d0acfaf  OC2SakuraRelay
 ## Thunderstore / r2modman
 
 当前 Thunderstore 没有《胡闹厨房2》社区，所以本版本只能先从 GitHub Releases 下载，不能声称已上架 r2modman。申请新游戏社区的资料见 `docs/THUNDERSTORE.md`。
-
