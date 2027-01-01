@@ -211,7 +211,13 @@ internal static class Program
         RelayPathSummary relaySummary = host.GetProbeSummary(GuestId, RelayPathKind.SakuraRelay);
         RelayPathSummary nativeSummary = host.GetProbeSummary(GuestId, RelayPathKind.NativeSteamP2P);
         Check(relaySummary.Attempts >= RelayPathPolicy.MinimumSamples && relaySummary.Lost == 0, "clean relay loopback has zero probe loss");
-        Check(nativeSummary.Attempts == relaySummary.Attempts && nativeSummary.Lost > 0, "fake native path drops roughly half its replies, yielding higher loss than relay");
+        Check(relaySummary.Attempts >= RelayPathPolicy.MinimumSamples
+            && nativeSummary.Attempts >= RelayPathPolicy.MinimumSamples
+            && nativeSummary.Lost > 0
+            && (long)nativeSummary.Lost * relaySummary.Attempts > (long)relaySummary.Lost * nativeSummary.Attempts,
+            "fake native path drops outgoing probes, yielding a higher loss rate than relay; relay="
+            + relaySummary.Attempts + "/" + relaySummary.Lost + " native="
+            + nativeSummary.Attempts + "/" + nativeSummary.Lost);
         Thread.Sleep(Math.Max(200, options.ControlIntervalMilliseconds * 4));
         PumpPair(host, guest, hostReceived, guestReceived);
         Check(!host.IsUsingNativeFor(GuestId) && !guest.IsUsingNativeFor(HostId), "native with higher loss is not selected even when local RTT samples are tiny");
